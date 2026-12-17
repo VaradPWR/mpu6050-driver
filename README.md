@@ -8,7 +8,7 @@ An out-of-tree Linux kernel driver for the **InvenSense MPU6050** 6-axis IMU (3-
 - [x] Linux I2C client driver (`struct i2c_driver`) with Device Tree (`of_match_table`) and legacy `id_table` matching
 - [x] `regmap` I2C register abstraction (`devm_regmap_init_i2c`) & `devm_*` device-managed resources
 - [x] `WHO_AM_I` (`0x75`) hardware verification, wake-up (`PWR_MGMT_1`), sleep-on-remove, and endian-safe (`be16_to_cpu`) burst reads
-- [ ] Industrial I/O (IIO) subsystem integration (`/sys/bus/iio/devices/` channels, raw values, scales, and offsets)
+- [x] Industrial I/O (IIO) subsystem integration (`/sys/bus/iio/devices/` channels, raw values, scales, and offsets)
 - [ ] Data-Ready (`INT`) threaded IRQ handler & IIO triggered ring buffer (`kfifo`)
 - [ ] Concurrency (`mutex`) & Runtime Power Management (auto-sleep when idle)
 - [ ] Device Tree overlay (`.dts`) & userspace verification script
